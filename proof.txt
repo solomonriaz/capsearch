@@ -1,0 +1,65 @@
+3 dimensions, 10 points: all sets tried
+3 dimensions, 10 points: no kinds
+4 dimensions, 21 points: the layers in some direction are [(9, 9, 3)], because of (-1722, 39, -7)
+3 dimensions, 9 points: all sets tried
+3 dimensions, 9 points: 1 kind
+  9 + 9 + 3: 91 steps, 0 pairs leave room, 0 sets
+4 dimensions, 21 points: no kinds
+5 dimensions, 46 points: the layers in some direction are [(20, 20, 6), (20, 19, 7), (19, 19, 8), (20, 18, 8)], because of (-87570, 399, -30)
+4 dimensions, 20 points: the layers in some direction are [(9, 9, 2)], because of (-2007, 51, -10)
+  9 + 9 + 2: 91 steps, 1 pairs leave room, 1 sets
+4 dimensions, 20 points: 1 kind
+  20 + 20 + 6: 2,394 steps, 0 pairs leave room, 0 sets
+4 dimensions, 19 points: the layers in some direction are [(9, 9, 1), (9, 8, 2), (8, 8, 3)], because of (-1620, 45, -9)
+  9 + 9 + 1: 91 steps, 1 pairs leave room, 2 sets
+3 dimensions, 8 points: all sets tried
+3 dimensions, 8 points: 3 kinds
+  9 + 8 + 2: 273 steps, 1 pairs leave room, 1 sets
+  8 + 8 + 3: 3,791 steps, 9 pairs leave room, 0 sets
+4 dimensions, 19 points: 1 kind
+  20 + 19 + 7: 2,394 steps, 0 pairs leave room, 0 sets
+  19 + 19 + 8: 46,289 steps, 0 pairs leave room, 0 sets
+4 dimensions, 18 points: the layers in some direction are [(9, 9, 0), (9, 8, 1), (8, 8, 2), (9, 7, 2), (8, 7, 3)], because of (-450, 14, -3)
+  9 + 9 + 0: 91 steps, 4 pairs leave room, 4 sets
+  9 + 8 + 1: 273 steps, 10 pairs leave room, 11 sets
+  8 + 8 + 2: 3,791 steps, 35 pairs leave room, 53 sets
+3 dimensions, 7 points: all sets tried
+3 dimensions, 7 points: 2 kinds
+  9 + 7 + 2: 182 steps, 4 pairs leave room, 4 sets
+  8 + 7 + 3: 5,032 steps, 58 pairs leave room, 29 sets
+4 dimensions, 18 points: 20 kinds
+  20 + 18 + 8: 48,528 steps, 0 pairs leave room, 0 sets
+5 dimensions, 46 points: no kinds
+6 dimensions, 113 points: the layers in some direction are [(45, 45, 23), (45, 44, 24)], because of (-5633472, 4146, -120)
+5 dimensions, 45 points: the layers in some direction are [(20, 20, 5), (20, 19, 6), (19, 19, 7), (20, 18, 7), (19, 18, 8), (20, 17, 8), (18, 18, 9)], because of (-77700, 368, -28)
+  20 + 20 + 5: 3,366 steps, 0 pairs leave room, 0 sets
+  20 + 19 + 6: 2,394 steps, 0 pairs leave room, 0 sets
+  19 + 19 + 7: 47,261 steps, 0 pairs leave room, 0 sets
+  20 + 18 + 7: 49,824 steps, 0 pairs leave room, 0 sets
+  19 + 18 + 8: 948,506 steps, 0 pairs leave room, 0 sets
+4 dimensions, 17 points: the layers in some direction are [(9, 8, 0), (8, 8, 1), (9, 7, 1), (8, 7, 2), (9, 6, 2), (7, 7, 3)], because of (-780, 27, -6)
+  9 + 8 + 0: 273 steps, 29 pairs leave room, 29 sets
+  8 + 8 + 1: 3,791 steps, 244 pairs leave room, 288 sets
+  9 + 7 + 1: 182 steps, 29 pairs leave room, 33 sets
+  8 + 7 + 2: 5,032 steps, 370 pairs leave room, 492 sets
+3 dimensions, 6 points: all sets tried
+3 dimensions, 6 points: 3 kinds
+  9 + 6 + 2: 273 steps, 20 pairs leave room, 33 sets
+  7 + 7 + 3: 7,017 steps, 474 pairs leave room, 634 sets
+4 dimensions, 17 points: 143 kinds
+  20 + 17 + 8: 361,890 steps, 0 pairs leave room, 0 sets
+  18 + 18 + 9: 130,297,477 steps, 2 pairs leave room, 2 sets
+5 dimensions, 45 points: 1 kind
+  45 + 45 + 23: 4,097,571 steps, 0 pairs leave room, 0 sets
+5 dimensions, 44 points: the layers in some direction are [(20, 20, 4), (20, 19, 5), (19, 19, 6), (20, 18, 6), (19, 18, 7), (20, 17, 7), (18, 18, 8), (19, 17, 8)], because of (-61530, 306, -24)
+  20 + 20 + 4: 5,310 steps, 0 pairs leave room, 0 sets
+  20 + 19 + 5: 3,366 steps, 0 pairs leave room, 0 sets
+  19 + 19 + 6: 72,533 steps, 0 pairs leave room, 0 sets
+  20 + 18 + 6: 52,848 steps, 0 pairs leave room, 0 sets
+  19 + 18 + 7: 1,033,610 steps, 0 pairs leave room, 0 sets
+  20 + 17 + 7: 387,486 steps, 0 pairs leave room, 0 sets
+  18 + 18 + 8: 166,964,989 steps, 2 pairs leave room, 18 sets
+  19 + 17 + 8: 7,777,303 steps, 0 pairs leave room, 0 sets
+5 dimensions, 44 points: 1 kind
+  45 + 44 + 24: 4,097,571 steps, 0 pairs leave room, 0 sets
+6 dimensions, 113 points: no kinds
